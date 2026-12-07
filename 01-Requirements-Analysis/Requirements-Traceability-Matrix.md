@@ -33,22 +33,36 @@ Test design coverage and execution status are evaluated separately.
 | REQ-LOG-008 | TC-LOGIN-010 | Executed |
 | REQ-LOG-009 | TC-LOGIN-011 | Executed |
 | REQ-LOG-010 | TC-LOGIN-007 | Executed |
+| REQ-LOG-OBS-001 | TC-LOGIN-008 | Observation |
+| REQ-LOG-OBS-002 | TC-LOGIN-012 | Observation |
+
 
 ### 3.2 Registration
 
 | Requirement ID | Related Test Cases | Execution Status |
 |---|---|---|
-| REQ-REG-001 | TC-REG-001 to TC-REG-022 | Executed |
+| REQ-REG-001 | TC-REG-001 to TC-REG-022 | Partially Executed |
 | REQ-REG-002 | TC-REG-001 | Executed |
 | REQ-REG-003 | TC-REG-002, TC-REG-003 | Executed |
 | REQ-REG-004 | TC-REG-004, TC-REG-005 | Executed |
-| REQ-REG-005 | TC-REG-008, TC-REG-009, TC-REG-010 | Executed |
+| REQ-REG-005 | TC-REG-008 | Executed |
 | REQ-REG-006 | TC-REG-011 | Executed |
 | REQ-REG-007 | TC-REG-012 | Executed |
 | REQ-REG-008 | TC-REG-013, TC-REG-014 | Executed |
 | REQ-REG-009 | TC-REG-015, TC-REG-016 | Executed |
 | REQ-REG-010 | TC-REG-018, TC-REG-019 | Executed |
 | REQ-REG-011 | TC-REG-020 | Executed |
+
+#### Additional Observed Behaviors
+
+| Requirement ID | Related Test Cases | Execution Status |
+|---|---|---|
+| REQ-REG-OBS-001 | TC-REG-006 | Observation |
+| REQ-REG-OBS-002 | TC-REG-007 | Executed |
+| REQ-REG-OBS-003 | TC-REG-009, TC-REG-010 | Executed |
+| REQ-REG-OBS-004 | TC-REG-017 | Observation |
+| REQ-REG-OBS-005 | TC-REG-021 | Observation |
+| REQ-REG-OBS-006 | TC-REG-022 | Observation |
 
 ### 3.3 OTP Verification
 
@@ -85,10 +99,18 @@ Test design coverage and execution status are evaluated separately.
 | REQ-FP-004 | TC-FP-007, TC-FP-008 | Executed |
 | REQ-FP-005 | TC-FP-008 | Executed |
 | REQ-FP-006 | TC-FP-009 | Executed |
+| REQ-FP-OBS-001 | TC-FP-006 | Executed |
+| REQ-FP-OBS-002 | TC-FP-010 | Executed |
 
-## 4. Test Cases Not Yet Mapped to Specific Requirements
+## 4. Traceability Limitations
 
-The following test cases have been designed and documented but are not directly mapped to a specific requirement in the current Requirements Catalog.
+Some test cases are exploratory in nature and do not represent independently confirmed application requirements.
+
+Their expected behavior must be evaluated against official requirements or clarified through further investigation.
+
+Unexecuted test cases remain part of the planned test scope and must not be considered verified.
+
+The detailed list of unverified scenarios is maintained in the Requirements Catalog and corresponding Test Execution reports.
 
 ### Login
 - TC-LOGIN-008: Password visibility controls.
