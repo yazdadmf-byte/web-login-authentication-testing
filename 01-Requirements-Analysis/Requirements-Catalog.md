@@ -97,7 +97,64 @@ The following distinctions are used:
 - **Not Yet Verified:** Functionality that has not been successfully tested.
 - **Derived:** A requirement inferred from application behavior rather than official documentation.
 
-## 9. Related Documentation
+## 9. Additional Observed Behaviors
+
+The following behaviors were observed during manual testing. Their expected behavior has not been confirmed against official application requirements.
+
+They are documented for transparency and further investigation, rather than being treated as confirmed functional requirements.
+
+### 9.1 Login Observations
+
+| Test Case ID | Observed Behavior | Status |
+|---|---|---|
+| TC-LOGIN-008 | No Show/Hide password control was observed. | OBSERVATION |
+| TC-LOGIN-012 | Lockout messages were displayed without showing the remaining lockout time. | OBSERVATION |
+
+### 9.2 Registration Observations
+
+| Test Case ID | Observed Behavior | Status |
+|---|---|---|
+| TC-REG-006 | Full Name accepted numbers and special characters. | OBSERVATION |
+| TC-REG-007 | Full Name accepted Persian characters. | PASS |
+| TC-REG-017 | Password fields accepted spaces. | OBSERVATION |
+| TC-REG-021 | Registration accepted an already-used Full Name. | OBSERVATION |
+| TC-REG-022 | No specific restriction or error was observed after repeated Create Account clicks. | OBSERVATION |
+
+### 9.3 Forgot Password Observations
+
+| Test Case ID | Observed Behavior | Status |
+|---|---|---|
+| TC-FP-006 | Email addresses with different letter casing were accepted. | PASS |
+| TC-FP-010 | The reset request rate limit remained effective after changing the email address. | PASS |
+
+## 10. Unverified and Exploratory Scenarios
+
+The following test cases have been designed but their behavior has not yet been verified.
+
+They must not be interpreted as confirmed application requirements.
+
+### OTP
+- TC-OTP-005: Requesting a new OTP before the previous code expires.
+- TC-OTP-006: Entering OTP using Persian digits.
+- TC-OTP-009: Refreshing the page after reaching the request limit.
+- TC-OTP-010: Requesting OTP using a different email after reaching the limit.
+- TC-OTP-011: Requesting OTP using a different browser.
+- TC-OTP-012: Requesting OTP using a different network.
+- TC-OTP-013: Verifying OTP after requesting a new code.
+- TC-OTP-014: Recovery behavior after maximum incorrect attempts.
+
+### Forgot Password
+- TC-FP-011: Rate-limit recovery after the full cooldown period.
+- TC-FP-012: Actual reset email delivery.
+- TC-FP-013: Opening the password reset link or token.
+- TC-FP-014: Invalid or expired reset token validation.
+- TC-FP-015: Completing the password reset process.
+- TC-FP-016: Logging in using the new password.
+- TC-FP-017: Logging in using the previous password after reset.
+
+These scenarios remain open testing activities and require execution before their expected behavior can be evaluated.
+
+## 11. Related Documentation
 
 - `02-Test-Cases/` – Test case specifications
 - `03-Test-Execution/` – Actual execution results
