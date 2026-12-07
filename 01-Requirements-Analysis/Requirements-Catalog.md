@@ -27,6 +27,8 @@ They should not be interpreted as officially confirmed business or system requir
 | REQ-LOG-008 | Correct credentials remain blocked while the account is locked. | Observed |
 | REQ-LOG-009 | Login becomes possible again after the lockout period ends. | Observed |
 | REQ-LOG-010 | Password characters are masked during entry. | Observed |
+| REQ-LOG-OBS-001 | No Show/Hide password control was observed. | Observed Behavior |
+| REQ-LOG-OBS-002 | Lockout messages do not display the remaining lockout time. | Observed Behavior |
 
 ## 4. Registration Requirements
 
@@ -87,6 +89,8 @@ They should not be interpreted as officially confirmed business or system requir
 | REQ-FP-004 | Repeated reset requests trigger a rate-limit mechanism. | Observed |
 | REQ-FP-005 | Further reset requests are blocked after the tested request limit is reached. | Observed |
 | REQ-FP-006 | The reset request restriction persists after page refresh. | Observed |
+| REQ-FP-OBS-001 | Email addresses with different letter casing are accepted. | Observed Behavior |
+| REQ-FP-OBS-002 | The reset request rate limit remains effective after changing the email address. | Observed Behavior |
 
 **Note:** Actual reset email delivery, reset-token validation, and successful password replacement have not yet been verified.
 
@@ -122,7 +126,8 @@ They are documented for transparency and further investigation, rather than bein
 | Test Case ID | Observed Behavior | Status |
 |---|---|---|
 | TC-REG-006 | Full Name accepted numbers and special characters. | OBSERVATION |
-| TC-REG-007 | Full Name accepted Persian characters. | PASS |
+| TC-REG-007 | Full Name accepted Persian characters. | OBSERVATION |
+| TC-REG-009 | Email addresses with leading or trailing spaces were accepted. | OBSERVATION |
 | TC-REG-017 | Password fields accepted spaces. | OBSERVATION |
 | TC-REG-021 | Registration accepted an already-used Full Name. | OBSERVATION |
 | TC-REG-022 | No specific restriction or error was observed after repeated Create Account clicks. | OBSERVATION |
@@ -131,8 +136,8 @@ They are documented for transparency and further investigation, rather than bein
 
 | Test Case ID | Observed Behavior | Status |
 |---|---|---|
-| TC-FP-006 | Email addresses with different letter casing were accepted. | PASS |
-| TC-FP-010 | The reset request rate limit remained effective after changing the email address. | PASS |
+| TC-FP-006 | Email addresses with different letter casing were accepted. | OBSERVATION |
+| TC-FP-010 | The reset request rate limit remained effective after changing the email address. | OBSERVATION |
 
 ## 10. Unverified and Exploratory Scenarios
 
