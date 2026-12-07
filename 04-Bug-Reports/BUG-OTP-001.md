@@ -1,66 +1,71 @@
 
-# BUG-OTP-001: Inconsistent OTP Request Limit
+# BUG-OTP-001: OTP Request Limit - False Positive
 
-## 1. Bug Information
+## 1. Bug Overview
 
 - Bug ID: BUG-OTP-001
 - Module: OTP Verification
-- Bug Type: Functional / UI Consistency
-- Severity: Medium
-- Status: Open
+- Severity: Not Applicable
+- Priority: Not Applicable
+- Status: Closed - Not a Bug
+- Report Type: False Positive
 
-## 2. Bug Summary
+## 2. Initial Observation
 
-The OTP request warning indicates that the user
-can request an OTP up to 3 times. However, the
-application actually allows 5 requests before
-blocking further attempts.
+During initial testing, the message:
 
-## 3. Preconditions
+"Code generated (expires in 2 minutes, 3 tries)"
 
-- User is on the OTP verification page.
-- The OTP request functionality is available.
+was interpreted as an indication that the application
+allowed only 3 OTP generation requests.
 
-## 4. Steps to Reproduce
+However, this interpretation was incorrect.
 
-1. Open the OTP verification page.
-2. Request an OTP code repeatedly.
-3. Observe the warning message displayed by the application.
-4. Continue requesting new OTP codes.
-5. Count the total number of successful requests.
-6. Attempt another request after the fifth request.
+## 3. Investigation Results
 
-## 5. Expected Result
+Further investigation confirmed that:
 
-The displayed warning and the actual OTP request
-limit should be consistent.
+- "2 minutes" refers to the OTP expiration time.
+- "3 tries" refers to the maximum number of incorrect OTP verification attempts.
+- The verification-attempt limit is independent of the OTP request limit.
+- The application allowed 10 OTP generation requests.
+- The 11th OTP request was blocked and a rate-limit error was displayed.
 
-If the intended limit is 3 requests, the
-application should block further requests
-after the third attempt.
+## 4. Expected Result
 
-## 6. Actual Result
+The OTP verification-attempt limit and OTP request
+limit should be clearly distinguished during testing.
 
-- The warning message indicates a limit of 3 requests.
-- The application allows 5 successful OTP requests.
-- Further requests are blocked after reaching the actual limit.
-- The following message is displayed:
+The application should enforce its configured
+limits consistently.
 
-"too many OTP requests please try again later"
+## 5. Actual Result
 
-## 7. Impact
+The application allowed 10 OTP requests and blocked
+the 11th request.
 
-The inconsistency between the displayed warning
-and actual application behavior may confuse users
-and reduce the reliability of the interface.
+The "3 tries" message referred to OTP verification
+attempts, not OTP generation requests.
 
-## 8. Additional Notes
+## 6. Conclusion
 
-- OTP expiration after 2 minutes worked correctly.
-- Incorrect OTP verification was blocked after 3 attempts.
-- The request limit persisted after page refresh.
+The initial issue was caused by an incorrect
+interpretation of the OTP generation message.
 
-## 9. Evidence
+No mismatch between the displayed verification
+limit and the actual OTP request limit was confirmed.
 
-Screenshots and additional test evidence will
-be attached here.
+Therefore, this report is classified as a False
+Positive and closed as Not a Bug.
+
+## 7. Related Test Documentation
+
+- 02-Test-Cases/OTP-Test-Cases.md
+- 03-Test-Execution/OTP-Test-Execution.md
+
+## 8. Test Evidence
+
+Evidence of the OTP request limit and verification
+attempt behavior can be added to:
+
+05-Test-Evidence/OTP/
