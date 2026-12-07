@@ -36,16 +36,15 @@ Test design coverage and execution status are evaluated separately.
 | REQ-LOG-OBS-001 | TC-LOGIN-008 | Observation |
 | REQ-LOG-OBS-002 | TC-LOGIN-012 | Observation |
 
-
 ### 3.2 Registration
 
 | Requirement ID | Related Test Cases | Execution Status |
 |---|---|---|
-| REQ-REG-001 | TC-REG-001 to TC-REG-022 | Partially Executed |
+| REQ-REG-001 | TC-REG-001 to TC-REG-022 | Executed |
 | REQ-REG-002 | TC-REG-001 | Executed |
 | REQ-REG-003 | TC-REG-002, TC-REG-003 | Executed |
 | REQ-REG-004 | TC-REG-004, TC-REG-005 | Executed |
-| REQ-REG-005 | TC-REG-008 | Executed |
+| REQ-REG-005 | TC-REG-008, TC-REG-010 | Executed |
 | REQ-REG-006 | TC-REG-011 | Executed |
 | REQ-REG-007 | TC-REG-012 | Executed |
 | REQ-REG-008 | TC-REG-013, TC-REG-014 | Executed |
@@ -59,7 +58,7 @@ Test design coverage and execution status are evaluated separately.
 |---|---|---|
 | REQ-REG-OBS-001 | TC-REG-006 | Observation |
 | REQ-REG-OBS-002 | TC-REG-007 | Executed |
-| REQ-REG-OBS-003 | TC-REG-009, TC-REG-010 | Executed |
+| REQ-REG-OBS-003 | TC-REG-009 | Observation |
 | REQ-REG-OBS-004 | TC-REG-017 | Observation |
 | REQ-REG-OBS-005 | TC-REG-021 | Observation |
 | REQ-REG-OBS-006 | TC-REG-022 | Observation |
@@ -112,17 +111,6 @@ Unexecuted test cases remain part of the planned test scope and must not be cons
 
 The detailed list of unverified scenarios is maintained in the Requirements Catalog and corresponding Test Execution reports.
 
-### Login
-- TC-LOGIN-008: Password visibility controls.
-- TC-LOGIN-012: Lockout feedback.
-
-### Registration
-- TC-REG-006: Numbers and special characters in Full Name.
-- TC-REG-007: Persian Full Name.
-- TC-REG-017: Spaces in password.
-- TC-REG-021: Duplicate Full Name.
-- TC-REG-022: Repeated Create Account clicks.
-
 ### OTP Verification
 - TC-OTP-005: Requesting a new OTP before the previous code expires.
 - TC-OTP-006: Persian digits.
@@ -134,12 +122,10 @@ The detailed list of unverified scenarios is maintained in the Requirements Cata
 - TC-OTP-014: Recovery behavior after maximum incorrect attempts.
 
 ### Forgot Password
-- TC-FP-006: Email address with different letter casing.
-- TC-FP-010: Different email after reaching the request limit.
 - TC-FP-011: Rate-limit recovery after cooldown.
 - TC-FP-012 to TC-FP-017: Email delivery and password reset workflow.
 
-These scenarios should be mapped to additional requirements or explicitly classified as exploratory tests in a future revision.
+These scenarios require additional execution or investigation before their expected behavior can be evaluated.
 
 ## 5. Known Verification Gaps
 
