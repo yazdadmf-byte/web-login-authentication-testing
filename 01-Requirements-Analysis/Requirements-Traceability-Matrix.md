@@ -3,102 +3,149 @@
 
 ## 1. Purpose
 
-This matrix establishes traceability between identified application requirements, test cases, and test execution results.
+This matrix establishes traceability between the identified application requirements, their related test cases, and actual test execution results.
 
-It helps evaluate test coverage and identify requirements that have not yet been fully verified.
+It helps evaluate test coverage, identify unverified requirements, and detect test cases that are not yet mapped to a documented requirement.
 
-## 2. Traceability Matrix
+## 2. Status Definitions
+
+- **Designed:** At least one related test case has been documented.
+- **Executed:** Related test cases have been executed. Refer to the execution report for individual results.
+- **Partially Executed:** Some related test cases have been executed, while others remain unexecuted.
+- **Not Executed:** No related test case has been executed.
+- **Partially Verified:** The behavior has been observed, but additional verification or evidence is required.
+
+Test design coverage and execution status are evaluated separately.
+
+## 3. Traceability Matrix
+
+### 3.1 Login
+
+| Requirement ID | Related Test Cases | Execution Status |
+|---|---|---|
+| REQ-LOG-001 | TC-LOGIN-001 to TC-LOGIN-006 | Executed |
+| REQ-LOG-002 | TC-LOGIN-001 | Executed |
+| REQ-LOG-003 | TC-LOGIN-002 | Executed |
+| REQ-LOG-004 | TC-LOGIN-003 | Executed |
+| REQ-LOG-005 | TC-LOGIN-004 | Executed |
+| REQ-LOG-006 | TC-LOGIN-005 | Executed |
+| REQ-LOG-007 | TC-LOGIN-009 | Executed |
+| REQ-LOG-008 | TC-LOGIN-010 | Executed |
+| REQ-LOG-009 | TC-LOGIN-011 | Executed |
+| REQ-LOG-010 | TC-LOGIN-007 | Executed |
+
+### 3.2 Registration
+
+| Requirement ID | Related Test Cases | Execution Status |
+|---|---|---|
+| REQ-REG-001 | TC-REG-001 to TC-REG-022 | Executed |
+| REQ-REG-002 | TC-REG-001 | Executed |
+| REQ-REG-003 | TC-REG-002, TC-REG-003 | Executed |
+| REQ-REG-004 | TC-REG-004, TC-REG-005 | Executed |
+| REQ-REG-005 | TC-REG-008, TC-REG-009, TC-REG-010 | Executed |
+| REQ-REG-006 | TC-REG-011 | Executed |
+| REQ-REG-007 | TC-REG-012 | Executed |
+| REQ-REG-008 | TC-REG-013, TC-REG-014 | Executed |
+| REQ-REG-009 | TC-REG-015, TC-REG-016 | Executed |
+| REQ-REG-010 | TC-REG-018, TC-REG-019 | Executed |
+| REQ-REG-011 | TC-REG-020 | Executed |
+
+### 3.3 OTP Verification
+
+| Requirement ID | Related Test Cases | Execution Status |
+|---|---|---|
+| REQ-OTP-001 | TC-OTP-001, TC-OTP-007, TC-OTP-008 | Executed |
+| REQ-OTP-002 | TC-OTP-001 | Executed |
+| REQ-OTP-003 | TC-OTP-002 | Executed |
+| REQ-OTP-004 | TC-OTP-003 | Partially Verified |
+| REQ-OTP-005 | TC-OTP-004 | Executed |
+| REQ-OTP-006 | TC-OTP-004 | Executed |
+| REQ-OTP-007 | TC-OTP-007 | Executed |
+| REQ-OTP-008 | TC-OTP-008 | Executed |
+
+### 3.4 Profile and Session Management
+
+| Requirement ID | Related Test Cases | Execution Status |
+|---|---|---|
+| REQ-SES-001 | TC-SESSION-001 | Executed |
+| REQ-SES-002 | TC-SESSION-002 | Executed |
+| REQ-SES-003 | TC-SESSION-003 | Executed |
+| REQ-SES-004 | TC-SESSION-003 | Executed |
+| REQ-SES-005 | TC-SESSION-004 | Executed |
+| REQ-SES-006 | TC-SESSION-005 | Executed |
+| REQ-SES-007 | TC-SESSION-006 | Executed |
+
+### 3.5 Forgot Password
+
+| Requirement ID | Related Test Cases | Execution Status |
+|---|---|---|
+| REQ-FP-001 | TC-FP-001 to TC-FP-017 | Partially Executed |
+| REQ-FP-002 | TC-FP-001, TC-FP-002, TC-FP-003, TC-FP-004 | Executed |
+| REQ-FP-003 | TC-FP-005 | Executed |
+| REQ-FP-004 | TC-FP-007, TC-FP-008 | Executed |
+| REQ-FP-005 | TC-FP-008 | Executed |
+| REQ-FP-006 | TC-FP-009 | Executed |
+
+## 4. Test Cases Not Yet Mapped to Specific Requirements
+
+The following test cases have been designed and documented but are not directly mapped to a specific requirement in the current Requirements Catalog.
 
 ### Login
-
-| Requirement ID | Related Test Cases | Execution Status |
-|---|---|---|
-| REQ-LOG-001 | TC-LOGIN-001, TC-LOGIN-002, TC-LOGIN-003, TC-LOGIN-004, TC-LOGIN-005, TC-LOGIN-006 | Covered |
-| REQ-LOG-002 | TC-LOGIN-001 | Covered |
-| REQ-LOG-003 | TC-LOGIN-002 | Covered |
-| REQ-LOG-004 | TC-LOGIN-003 | Covered |
-| REQ-LOG-005 | TC-LOGIN-004 | Covered |
-| REQ-LOG-006 | TC-LOGIN-005 | Covered |
-| REQ-LOG-007 | TC-LOGIN-009 | Covered |
-| REQ-LOG-008 | TC-LOGIN-010 | Covered |
-| REQ-LOG-009 | TC-LOGIN-011 | Covered |
-| REQ-LOG-010 | TC-LOGIN-007 | Covered |
+- TC-LOGIN-008: Password visibility controls.
+- TC-LOGIN-012: Lockout feedback.
 
 ### Registration
-
-| Requirement ID | Related Test Cases | Execution Status |
-|---|---|---|
-| REQ-REG-001 | TC-REG-001 to TC-REG-022 | Covered |
-| REQ-REG-002 | TC-REG-001 | Covered |
-| REQ-REG-003 | TC-REG-002, TC-REG-003 | Covered |
-| REQ-REG-004 | TC-REG-004, TC-REG-005 | Covered |
-| REQ-REG-005 | TC-REG-010, TC-REG-011, TC-REG-012 | Covered |
-| REQ-REG-006 | TC-REG-013 | Covered |
-| REQ-REG-007 | TC-REG-014 | Covered |
-| REQ-REG-008 | TC-REG-015, TC-REG-016 | Covered |
-| REQ-REG-009 | TC-REG-017, TC-REG-018 | Covered |
-| REQ-REG-010 | TC-REG-019, TC-REG-020 | Covered |
-| REQ-REG-011 | TC-REG-021 | Covered |
+- TC-REG-006: Numbers and special characters in Full Name.
+- TC-REG-007: Persian Full Name.
+- TC-REG-017: Spaces in password.
+- TC-REG-021: Duplicate Full Name.
+- TC-REG-022: Repeated Create Account clicks.
 
 ### OTP Verification
-
-| Requirement ID | Related Test Cases | Execution Status |
-|---|---|---|
-| REQ-OTP-001 | TC-OTP-001, TC-OTP-007, TC-OTP-008 | Covered |
-| REQ-OTP-002 | TC-OTP-001 | Covered |
-| REQ-OTP-003 | TC-OTP-002 | Covered |
-| REQ-OTP-004 | TC-OTP-003 | Partially Verified |
-| REQ-OTP-005 | TC-OTP-004 | Covered |
-| REQ-OTP-006 | TC-OTP-004 | Covered |
-| REQ-OTP-007 | TC-OTP-007 | Covered |
-| REQ-OTP-008 | TC-OTP-008 | Covered |
-
-### Profile and Session Management
-
-| Requirement ID | Related Test Cases | Execution Status |
-|---|---|---|
-| REQ-SES-001 | TC-SES-001 | Covered |
-| REQ-SES-002 | TC-SES-002 | Covered |
-| REQ-SES-003 | TC-SES-003 | Covered |
-| REQ-SES-004 | TC-SES-003 | Covered |
-| REQ-SES-005 | TC-SES-004 | Covered |
-| REQ-SES-006 | TC-SES-005 | Covered |
-| REQ-SES-007 | TC-SES-006 | Covered |
+- TC-OTP-005: Requesting a new OTP before the previous code expires.
+- TC-OTP-006: Persian digits.
+- TC-OTP-009: Refresh after reaching the request limit.
+- TC-OTP-010: Different email after reaching the request limit.
+- TC-OTP-011: Different browser.
+- TC-OTP-012: Different network.
+- TC-OTP-013: Verification after requesting a new OTP.
+- TC-OTP-014: Recovery behavior after maximum incorrect attempts.
 
 ### Forgot Password
+- TC-FP-006: Email address with different letter casing.
+- TC-FP-010: Different email after reaching the request limit.
+- TC-FP-011: Rate-limit recovery after cooldown.
+- TC-FP-012 to TC-FP-017: Email delivery and password reset workflow.
 
-| Requirement ID | Related Test Cases | Execution Status |
-|---|---|---|
-| REQ-FP-001 | TC-FP-001 to TC-FP-017 | Partially Covered |
-| REQ-FP-002 | TC-FP-001, TC-FP-002, TC-FP-003, TC-FP-004 | Covered |
-| REQ-FP-003 | TC-FP-005, TC-FP-006, TC-FP-007 | Covered |
-| REQ-FP-004 | TC-FP-007, TC-FP-008 | Covered |
-| REQ-FP-005 | TC-FP-008, TC-FP-009 | Covered |
-| REQ-FP-006 | TC-FP-010 | Not Yet Verified |
+These scenarios should be mapped to additional requirements or explicitly classified as exploratory tests in a future revision.
 
-## 3. Coverage Notes
+## 5. Known Verification Gaps
 
-- A requirement is considered covered when at least one related test case has been designed.
-- Coverage does not necessarily mean that all related test cases have been executed successfully.
-- Partially verified requirements need additional execution or evidence.
-- Test cases marked NOT EXECUTED remain part of the planned test coverage.
+The following areas require additional testing or evidence:
 
-## 4. Known Coverage Gaps
-
-The following areas require additional verification:
-
-- Actual OTP expiration behavior.
-- OTP behavior after requesting a replacement code.
-- OTP restriction recovery behavior.
+- Independent verification of actual OTP expiration.
+- OTP replacement behavior after requesting a new code.
+- OTP verification restriction recovery.
+- OTP request-limit behavior across different browsers and networks.
 - Password reset email delivery.
 - Reset token validation and expiration.
 - Successful password replacement.
 - Login using the new password after reset.
 - Login using the old password after reset.
-- Forgot Password request-limit recovery.
+- Forgot Password request-limit recovery after the full cooldown period.
 
-## 5. Related Documents
+## 6. Traceability Notes
 
-- `Requirements-Catalog.md`
-- `02-Test-Cases/`
-- `03-Test-Execution/`
+- A designed test case does not automatically mean that the related requirement has been successfully verified.
+- Execution results must be checked in the corresponding Test Execution report.
+- OBSERVATION results must not be interpreted as confirmed defects without validating the expected behavior.
+- NOT EXECUTED scenarios remain open verification items.
+- Requirements in this project are derived from observed application behavior because an official SRS document was not available.
+
+## 7. Related Documents
+
+- Requirements-Catalog.md
+- 02-Test-Cases/
+- 03-Test-Execution/
+- 04-Bug-Reports/
+- 05-Test-Evidence/
