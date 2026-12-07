@@ -63,6 +63,18 @@ Evidence files are stored in:
 | OTP-EVIDENCE-006 | Third incorrect OTP verification attempt |
 | OTP-EVIDENCE-007 | Verification blocked on the 4th attempt |
 
+## Evidence Collection Method
+
+A Click Counter application with a time display was used during OTP verification testing to track the number of attempts and their corresponding timing.
+
+The laptop screen was divided into two sections:
+- One section displayed the application under test.
+- The other section displayed the click counter and time information.
+
+This setup provides supplementary evidence of the number and timing of OTP verification attempts, particularly when verifying the three-attempt restriction.
+
+**Note:** The timing evidence supports the sequence and timing of the attempts. It does not independently establish the exact OTP expiration time.
+
 ## 6. Notes
 
 All executed results are based on observed
