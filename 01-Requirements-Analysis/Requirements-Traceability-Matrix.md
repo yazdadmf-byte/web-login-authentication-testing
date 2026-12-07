@@ -67,7 +67,7 @@ Test design coverage and execution status are evaluated separately.
 
 | Requirement ID | Related Test Cases | Execution Status |
 |---|---|---|
-| REQ-OTP-001 | TC-OTP-001, TC-OTP-007, TC-OTP-008 | Executed |
+| REQ-OTP-001 | TC-OTP-001 | Executed |
 | REQ-OTP-002 | TC-OTP-001 | Executed |
 | REQ-OTP-003 | TC-OTP-002 | Executed |
 | REQ-OTP-004 | TC-OTP-003 | Partially Verified |
