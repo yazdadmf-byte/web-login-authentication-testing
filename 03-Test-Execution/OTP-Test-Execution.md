@@ -1,42 +1,65 @@
 
 # OTP Verification - Test Execution Report
 
-## 1. Test Environment
+## 1. Test Overview
 
 - Application: TestYard
-- Test Type: Manual Testing
+- Testing Type: Manual Testing
 - Module: OTP Verification
-- Execution Date: December 6, 2026
 
 ## 2. Test Execution Results
 
 | Test ID | Test Scenario | Actual Result | Status |
 |---|---|---|---|
-| TC-OTP-001 | Enter a valid OTP | The valid OTP was accepted, and the user was successfully redirected to the account | PASS |
-| TC-OTP-002 | Enter an incorrect OTP | Incorrect OTP was rejected | PASS |
-| TC-OTP-003 | Enter an expired OTP | OTP expired after approximately 2 minutes | PASS |
-| TC-OTP-004 | Enter incorrect OTP repeatedly | Verification was blocked after 3 incorrect attempts | PASS |
-| TC-OTP-007 | Request OTP repeatedly | Application allowed 5 requests despite the warning indicating a limit of 3 | OBSERVATION |
+| TC-OTP-001 | Verify OTP using a valid code | The valid OTP was accepted and the user was redirected to the account. | PASS |
+| TC-OTP-002 | Verify OTP using an incorrect code | The application rejected the incorrect OTP. | PASS |
+| TC-OTP-003 | Verify OTP after expiration | The OTP expired after approximately 2 minutes and could no longer be used. | PASS |
+| TC-OTP-004 | Enter incorrect OTP repeatedly | After 3 consecutive incorrect verification attempts, further attempts were blocked. | PASS |
+| TC-OTP-005 | Request a new OTP before the previous code expires | Not verified. | NOT EXECUTED |
+| TC-OTP-006 | Enter OTP using Persian digits | Not tested. | NOT EXECUTED |
+| TC-OTP-007 | Submit repeated OTP requests | The application allowed 10 OTP requests. | PASS |
+| TC-OTP-008 | Submit another OTP request after reaching the limit | The 11th OTP request was blocked and a rate-limit error was displayed. | PASS |
+| TC-OTP-009 | Refresh the page after reaching the OTP request limit | Not verified under controlled conditions. | NOT EXECUTED |
+| TC-OTP-010 | Request OTP using a different email after reaching the limit | Not verified under controlled conditions. | NOT EXECUTED |
+| TC-OTP-011 | Request OTP using a different browser | Not tested. | NOT EXECUTED |
+| TC-OTP-012 | Request OTP using a different network | Not tested. | NOT EXECUTED |
+| TC-OTP-013 | Verify OTP after requesting a new code | Not verified. | NOT EXECUTED |
+| TC-OTP-014 | Verify OTP after the maximum number of incorrect attempts | The verification restriction after 3 incorrect attempts was observed. A separate recovery test was not performed. | NOT EXECUTED |
 
 ## 3. Additional Observations
 
-- OTP expiration time was approximately 2 minutes.
-- Verification was restricted after 3 incorrect attempts.
-- The OTP request warning and actual request limit were inconsistent.
-- Further investigation is required to determine the exact rate-limit behavior.
+- The application displayed the message:
+  "Code generated (expires in 2 minutes, 3 tries)".
+- The 2-minute value refers to OTP expiration time.
+- The 3-try value refers to the maximum number of OTP verification attempts.
+- The verification-attempt limit is separate from the OTP request limit.
+- The application allowed 10 OTP requests.
+- The 11th OTP request was blocked by the application.
+- The exact cooldown duration for OTP requests has not been established.
 
 ## 4. Test Summary
 
-- Total Test Scenarios: 5
-- Passed: 4
-- Observations: 1
-- Not Executed: 0
+| Metric | Count |
+|---|---:|
+| Total Test Scenarios | 14 |
+| Passed | 6 |
+| Failed | 0 |
+| Not Executed | 8 |
 
-## 5. Conclusion
+## 5. Notes
 
-The OTP verification module demonstrated
-basic validation and attempt restriction behavior.
+All executed results are based on observed
+application behavior during manual testing.
 
-An inconsistency was identified between
-the displayed OTP request limit and the
-actual application behavior.
+The observed limits are:
+- OTP expiration: approximately 2 minutes
+- Incorrect verification attempts: 3
+- OTP requests: 10 successful requests
+
+These values represent observed behavior and
+must be compared against official requirements
+before being treated as confirmed specifications.
+
+Scenarios marked as NOT EXECUTED require
+additional testing before final conclusions
+can be made.
