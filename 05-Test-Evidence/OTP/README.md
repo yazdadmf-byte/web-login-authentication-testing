@@ -1,24 +1,34 @@
 
 # OTP Test Evidence
 
-This directory contains screenshots and other
-evidence collected during manual testing of
-the OTP verification module.
+This directory contains screenshots collected during manual OTP testing.
 
-## Evidence Files
+## Evidence List
 
-| Evidence ID | Description |
-|---|---|
-| OTP-EVIDENCE-001 | OTP generation message showing the 2-minute expiration and 3 verification attempts |
-| OTP-EVIDENCE-002 | Successful OTP request at the 10th request |
-| OTP-EVIDENCE-003 | Rate-limit error displayed after the 11th OTP request |
-| OTP-EVIDENCE-004 | OTP verification blocked after 3 incorrect attempts |
+| Evidence ID | Description | Related Test Cases |
+|---|---|---|
+| OTP-EVIDENCE-001 | Initial OTP generation message showing the 2-minute expiration notice and 3 verification tries | TC-OTP-001, TC-OTP-003, TC-OTP-004 |
+| OTP-EVIDENCE-002 | Successful completion of 10 OTP generation requests | TC-OTP-007 |
+| OTP-EVIDENCE-003 | Rate-limit error displayed after the 11th OTP generation request | TC-OTP-008 |
+| OTP-EVIDENCE-004 | First incorrect OTP verification attempt | TC-OTP-004 |
+| OTP-EVIDENCE-005 | Second incorrect OTP verification attempt | TC-OTP-004 |
+| OTP-EVIDENCE-006 | Third incorrect OTP verification attempt | TC-OTP-004 |
+| OTP-EVIDENCE-007 | Verification blocked after the maximum number of incorrect attempts | TC-OTP-004 |
+
+## Evidence Collection Method
+
+A Click Counter application with a time display was used to track the number and timing of OTP verification attempts.
+
+The laptop screen was divided into two sections:
+- The application under test.
+- The Click Counter application displaying the attempt count and timing.
+
+This setup provides supplementary evidence for the sequence and timing of verification attempts.
+
+**Limitation:** The initial OTP message indicates a 2-minute expiration period, but the screenshots do not independently prove the exact expiration behavior.
 
 ## Notes
 
-All evidence files should be captured directly
-from the TestYard application.
-
-Screenshots should clearly show the relevant
-application behavior without exposing passwords,
-private account information, or sensitive data.
+- Evidence files are provided for traceability between test cases and execution results.
+- The screenshots document observed application behavior.
+- Scenarios marked as NOT EXECUTED in the test execution report are not represented as successfully tested.
