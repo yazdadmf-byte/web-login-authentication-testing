@@ -1,59 +1,88 @@
 
-# Web Authentication - Manual Software Testing
+# Web Authentication – Manual Software Testing
+
+A manual QA portfolio project focused on testing authentication and account management workflows in the TestYard web application.
+
+The project demonstrates practical knowledge of test analysis, test case design, manual test execution, defect investigation, and evidence-based reporting.
 
 ## Project Overview
 
-This project focuses on manual testing of the
-authentication workflows of the TestYard web application.
+The objective of this project is to evaluate the behavior of web authentication workflows, identify potential issues, validate input handling, and document test results in a structured and traceable manner.
 
-The main objective is to evaluate application behavior,
-identify functional defects, validate input handling,
-and document test execution results.
+Testing is performed manually, with test cases and execution results maintained in Markdown format.
+
+## Application Under Test
+
+- **Application:** TestYard
+- **Testing Type:** Manual Software Testing
+- **Test Environment:** Web Browser
+- **Test Documentation:** Markdown
+- **Test Management:** GitHub Repository
 
 ## Testing Scope
 
-The project covers the following areas:
+The project currently covers five major modules:
 
-- User Login
-- Input Validation
-- Password Validation
-- OTP Verification
-- Account Lockout Behavior
-- Session Management
+| Module | Description |
+|---|---|
+| Login | Authentication, input validation, incorrect credentials, and account lockout |
+| Registration | Registration form validation, input boundaries, duplicate accounts, and password rules |
+| OTP Verification | OTP generation, verification, expiration notice, and request/verification limits |
+| Profile & Session Management | Profile access, profile updates, session behavior, and logout |
+| Forgot Password | Password reset requests, input validation, and request rate limiting |
 
-## Testing Approach
+## Testing Techniques
 
-The following testing techniques and approaches
-are used throughout this project:
+The following testing techniques and approaches are applied:
 
 - Functional Testing
-- Negative Testing
-- Boundary Value Analysis
-- Equivalence Partitioning
-- UI Validation
+- Positive and Negative Testing
+- Boundary Value Analysis (BVA)
+- Equivalence Partitioning (EP)
+- Input Validation Testing
+- Error Handling Testing
+- Session Management Testing
 - Security-Oriented Testing
+- Exploratory Testing
 
-## Project Structure
+## Test Execution Summary
+
+The current execution reports contain the following results:
+
+| Module | Total Test Cases | PASS | OBSERVATION | NOT EXECUTED |
+|---|---:|---:|---:|---:|
+| Login | 12 | 10 | 2 | 0 |
+| Registration | 22 | 17 | 5 | 0 |
+| OTP Verification | 14 | 6 | 0 | 8 |
+| Profile & Session | 6 | 6 | 0 | 0 |
+| Forgot Password | 17 | 10 | 0 | 7 |
+| **Total** | **71** | **49** | **7** | **15** |
+
+**Note:** Test cases marked as `NOT EXECUTED` have not been verified. `OBSERVATION` is used when behavior was observed but its expected result cannot be conclusively determined from the available requirements.
+
+## Repository Structure
 
 | Directory | Description |
 |---|---|
-| 01-Requirements-Analysis | Requirements analysis |
-| 02-Test-Cases | Test case documentation |
-| 03-Test-Execution | Test execution results |
-| 04-Bug-Reports | Identified defects |
-| 05-Test-Evidence | Screenshots and test evidence |
+| `01-Requirements-Analysis/` | Requirements analysis and testing scope |
+| `02-Test-Cases/` | Documented test scenarios for each module |
+| `03-Test-Execution/` | Actual test execution results |
+| `04-Bug-Reports/` | Defect investigation and bug reports |
+| `05-Test-Evidence/` | Screenshots and supporting test evidence |
 
-## Test Results
+## Test Documentation
 
-The Login module has been tested through
-multiple manual test scenarios.
+Each module has dedicated test case and test execution documents.
 
-Detailed execution results are available
-in the Test Execution directory.
+The documentation aims to maintain traceability between:
+- Test scenarios
+- Execution results
+- Supporting evidence
+- Defect reports, where applicable
 
 ## Defect Reporting
 
-Identified defects are documented with:
+Potential defects are investigated and documented using structured reports containing:
 
 - Bug ID
 - Summary
@@ -61,20 +90,25 @@ Identified defects are documented with:
 - Steps to Reproduce
 - Expected Result
 - Actual Result
-- Severity
-- Impact
+- Severity and Priority
+- Status
+- Supporting Evidence
+
+A suspected OTP request-limit issue was investigated and classified as a false positive after clarifying the distinction between OTP generation limits and incorrect verification attempts.
 
 ## Tools
 
-- GitHub
-- Manual Testing
-- Markdown Documentation
-- Web Browser
+- GitHub – Version control and project documentation
+- Markdown – Test case and report documentation
+- Web Browser – Manual test execution
+- Click Counter with Time Display – Supplementary tracking of OTP verification attempts
 
 ## Project Status
 
-Ongoing
+**Status: Ongoing**
 
-Additional test scenarios, execution reports,
-and defect documentation will be added
-as the project progresses.
+The five authentication modules have initial test case and execution documentation. Further work includes improving requirements traceability, expanding test evidence, reviewing unexecuted scenarios, and refining the final project documentation.
+
+---
+
+This repository is maintained as a practical manual software testing portfolio project.
