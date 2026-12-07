@@ -43,6 +43,12 @@ They should not be interpreted as officially confirmed business or system requir
 | REQ-REG-009 | Password input has an observed maximum length of 30 characters. | Observed |
 | REQ-REG-010 | Password and confirmation fields are compared during registration. | Observed |
 | REQ-REG-011 | Successful registration displays a confirmation message. | Observed |
+| REQ-REG-OBS-001 | Full Name accepts numbers and special characters. | Observed Behavior |
+| REQ-REG-OBS-002 | Full Name accepts Persian characters. | Observed Behavior |
+| REQ-REG-OBS-003 | Email addresses with leading or trailing spaces are accepted. | Observed Behavior |
+| REQ-REG-OBS-004 | Password fields accept spaces. | Observed Behavior |
+| REQ-REG-OBS-005 | Duplicate Full Names are accepted. | Observed Behavior |
+| REQ-REG-OBS-006 | Repeated Create Account clicks do not display a specific restriction or error. | Observed Behavior |
 
 ## 5. OTP Verification Requirements
 
@@ -93,6 +99,7 @@ Some behaviors remain unverified or require additional investigation.
 The following distinctions are used:
 
 - **Observed:** Behavior directly observed during manual testing.
+- **Observed Behavior:** A behavior recorded during testing that has not necessarily been confirmed as compliant or non-compliant with official requirements.
 - **Observed Message:** Information displayed by the application but not independently verified.
 - **Not Yet Verified:** Functionality that has not been successfully tested.
 - **Derived:** A requirement inferred from application behavior rather than official documentation.
