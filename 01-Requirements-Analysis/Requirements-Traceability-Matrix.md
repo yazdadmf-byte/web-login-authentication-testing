@@ -10,6 +10,7 @@ It helps evaluate test coverage, identify unverified requirements, and detect te
 ## 2. Status Definitions
 
 - **Designed:** At least one related test case has been documented.
+- **Observation:** Related test cases have been executed and the behavior has been recorded, but compliance with an official requirement has not been confirmed.
 - **Executed:** Related test cases have been executed. Refer to the execution report for individual results.
 - **Partially Executed:** Some related test cases have been executed, while others remain unexecuted.
 - **Not Executed:** No related test case has been executed.
@@ -57,7 +58,7 @@ Test design coverage and execution status are evaluated separately.
 | Requirement ID | Related Test Cases | Execution Status |
 |---|---|---|
 | REQ-REG-OBS-001 | TC-REG-006 | Observation |
-| REQ-REG-OBS-002 | TC-REG-007 | Executed |
+| REQ-REG-OBS-002 | TC-REG-007 | Observation |
 | REQ-REG-OBS-003 | TC-REG-009 | Observation |
 | REQ-REG-OBS-004 | TC-REG-017 | Observation |
 | REQ-REG-OBS-005 | TC-REG-021 | Observation |
@@ -98,8 +99,8 @@ Test design coverage and execution status are evaluated separately.
 | REQ-FP-004 | TC-FP-007, TC-FP-008 | Executed |
 | REQ-FP-005 | TC-FP-008 | Executed |
 | REQ-FP-006 | TC-FP-009 | Executed |
-| REQ-FP-OBS-001 | TC-FP-006 | Executed |
-| REQ-FP-OBS-002 | TC-FP-010 | Executed |
+| REQ-FP-OBS-001 | TC-FP-006 | Observation |
+| REQ-FP-OBS-002 | TC-FP-010 | Observation |
 
 ## 4. Traceability Limitations
 
