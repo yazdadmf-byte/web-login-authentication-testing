@@ -29,7 +29,7 @@ The project currently covers five major modules:
 | Registration | Registration form validation, input boundaries, duplicate accounts, and password rules |
 | OTP Verification | OTP generation, verification, expiration notice, and request/verification limits |
 | Profile & Session Management | Profile access, profile updates, session behavior, and logout |
-| Forgot Password | Password reset requests, input validation, and request rate limiting |
+| Forgot Password | Password reset requests, email validation, request rate limiting, and cooldown recovery |
 
 ## Testing Techniques
 
@@ -55,8 +55,8 @@ The current execution reports contain the following results:
 | Registration | 22 | 17 | 5 | 0 |
 | OTP Verification | 14 | 6 | 0 | 8 |
 | Profile & Session | 6 | 6 | 0 | 0 |
-| Forgot Password | 17 | 10 | 0 | 7 |
-| **Total** | **71** | **49** | **7** | **15** |
+| Forgot Password | 17 | 11 | 0 | 6 |
+| **Total** | **71** | **50** | **7** | **14** |
 
 **Note:** Test cases marked as `NOT EXECUTED` have not been verified. `OBSERVATION` is used when behavior was observed but its expected result cannot be conclusively determined from the available requirements.
 
@@ -107,7 +107,16 @@ A suspected OTP request-limit issue was investigated and classified as a false p
 
 **Status: Ongoing**
 
-The five authentication modules have initial test case and execution documentation. Further work includes improving requirements traceability, expanding test evidence, reviewing unexecuted scenarios, and refining the final project documentation.
+The five authentication modules have initial test case design, execution reports, and requirements traceability documentation.
+
+Selected scenarios are supported by screenshots and supplementary test evidence.
+
+Further work includes:
+- Reviewing unexecuted test scenarios.
+- Verifying the complete password reset workflow, including actual email delivery and token validation.
+- Expanding test evidence where necessary.
+- Improving requirements traceability.
+- Refining the final project documentation.
 
 ---
 
