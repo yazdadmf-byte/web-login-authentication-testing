@@ -95,7 +95,7 @@ Test design coverage and execution status are evaluated separately.
 | REQ-FP-001 | TC-FP-001 to TC-FP-017 | Partially Executed |
 | REQ-FP-002 | TC-FP-001, TC-FP-002, TC-FP-003, TC-FP-004 | Executed |
 | REQ-FP-003 | TC-FP-005 | Executed |
-| REQ-FP-004 | TC-FP-007, TC-FP-008 | Executed |
+| REQ-FP-004 | TC-FP-007, TC-FP-008, TC-FP-011 | Executed |
 | REQ-FP-005 | TC-FP-008 | Executed |
 | REQ-FP-006 | TC-FP-009 | Executed |
 | REQ-FP-OBS-001 | TC-FP-006 | Executed |
@@ -112,6 +112,7 @@ Unexecuted test cases remain part of the planned test scope and must not be cons
 The detailed list of unverified scenarios is maintained in the Requirements Catalog and corresponding Test Execution reports.
 
 ### OTP Verification
+
 - TC-OTP-005: Requesting a new OTP before the previous code expires.
 - TC-OTP-006: Persian digits.
 - TC-OTP-009: Refresh after reaching the request limit.
@@ -122,8 +123,13 @@ The detailed list of unverified scenarios is maintained in the Requirements Cata
 - TC-OTP-014: Recovery behavior after maximum incorrect attempts.
 
 ### Forgot Password
-- TC-FP-011: Rate-limit recovery after cooldown.
-- TC-FP-012 to TC-FP-017: Email delivery and password reset workflow.
+
+- TC-FP-012: Actual reset email delivery.
+- TC-FP-013: Opening the password reset link or token.
+- TC-FP-014: Invalid or expired reset token validation.
+- TC-FP-015: Completing the password reset process.
+- TC-FP-016: Logging in using the new password.
+- TC-FP-017: Logging in using the previous password after reset.
 
 These scenarios require additional execution or investigation before their expected behavior can be evaluated.
 
@@ -140,7 +146,6 @@ The following areas require additional testing or evidence:
 - Successful password replacement.
 - Login using the new password after reset.
 - Login using the old password after reset.
-- Forgot Password request-limit recovery after the full cooldown period.
 
 ## 6. Traceability Notes
 
