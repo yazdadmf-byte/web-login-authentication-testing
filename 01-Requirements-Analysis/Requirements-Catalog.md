@@ -97,7 +97,6 @@ The requirements in this document are derived from observed application behavior
 Some behaviors remain unverified or require additional investigation.
 
 The following distinctions are used:
-
 - **Observed:** Behavior directly observed during manual testing.
 - **Observed Behavior:** A behavior recorded during testing that has not necessarily been confirmed as compliant or non-compliant with official requirements.
 - **Observed Message:** Information displayed by the application but not independently verified.
@@ -133,6 +132,7 @@ They are documented for transparency and further investigation, rather than bein
 |---|---|---|
 | TC-FP-006 | Email addresses with different letter casing were accepted. | PASS |
 | TC-FP-010 | The reset request rate limit remained effective after changing the email address. | PASS |
+| TC-FP-011 | A new reset request was allowed after waiting for the two-minute cooldown period. | PASS |
 
 ## 10. Unverified and Exploratory Scenarios
 
@@ -151,7 +151,6 @@ They must not be interpreted as confirmed application requirements.
 - TC-OTP-014: Recovery behavior after maximum incorrect attempts.
 
 ### Forgot Password
-- TC-FP-011: Rate-limit recovery after the full cooldown period.
 - TC-FP-012: Actual reset email delivery.
 - TC-FP-013: Opening the password reset link or token.
 - TC-FP-014: Invalid or expired reset token validation.
