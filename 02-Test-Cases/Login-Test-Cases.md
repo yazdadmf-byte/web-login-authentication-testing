@@ -37,10 +37,12 @@ and account lockout behavior.
 ## 4. Testing Techniques
 
 - Functional Testing
-- Negative Testing
-- Equivalence Partitioning
+- Positive and Negative Testing
+- Boundary Value Analysis (BVA)
+- Equivalence Partitioning (EP)
 - Input Validation Testing
 - Security-Oriented Testing
+- Error Handling Testing
 
 ## 5. Execution Reference
 
