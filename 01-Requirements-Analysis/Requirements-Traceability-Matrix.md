@@ -70,7 +70,7 @@ Test design coverage and execution status are evaluated separately.
 | REQ-OTP-001 | TC-OTP-001 | Executed |
 | REQ-OTP-002 | TC-OTP-001 | Executed |
 | REQ-OTP-003 | TC-OTP-002 | Executed |
-| REQ-OTP-004 | TC-OTP-003 | Partially Verified |
+| REQ-OTP-004 | TC-OTP-003 | Executed |
 | REQ-OTP-005 | TC-OTP-004 | Executed |
 | REQ-OTP-006 | TC-OTP-004 | Executed |
 | REQ-OTP-007 | TC-OTP-007 | Executed |
@@ -137,7 +137,6 @@ These scenarios require additional execution or investigation before their expec
 
 The following areas require additional testing or evidence:
 
-- Independent verification of actual OTP expiration.
 - OTP replacement behavior after requesting a new code.
 - OTP verification restriction recovery.
 - OTP request-limit behavior across different browsers and networks.
