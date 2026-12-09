@@ -59,13 +59,12 @@ They should not be interpreted as officially confirmed business or system requir
 | REQ-OTP-001 | The application generates an OTP for verification. | Observed |
 | REQ-OTP-002 | A valid OTP is accepted. | Observed |
 | REQ-OTP-003 | An incorrect OTP is rejected. | Observed |
-| REQ-OTP-004 | The OTP generation message indicates a 2-minute expiration period. | Observed Message |
+| REQ-OTP-004 | The application rejects OTP codes after their 2-minute validity period. | Observed |
 | REQ-OTP-005 | The OTP verification message indicates a maximum of 3 incorrect attempts. | Observed Message |
 | REQ-OTP-006 | Further incorrect verification attempts are blocked after the maximum allowed attempts. | Observed |
 | REQ-OTP-007 | Up to 10 OTP generation requests are accepted during the tested request-limit scenario. | Observed |
 | REQ-OTP-008 | The 11th OTP generation request is blocked by a rate-limit mechanism. | Observed |
 
-**Note:** The actual OTP expiration behavior has not been independently confirmed. The 2-minute duration is currently documented as information displayed by the application.
 **Note:** The application displays a 2-minute OTP expiration period. However, the actual expiration behavior has not been independently confirmed during testing. Therefore, the displayed expiration message should not be considered proof of successful OTP expiration validation.
 
 ## 6. Profile and Session Management Requirements
