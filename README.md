@@ -1,15 +1,14 @@
-
 # Web Authentication – Manual Software Testing
 
-A manual QA portfolio project focused on testing authentication and account management workflows in the TestYard web application.
+A manual QA portfolio project focused on evaluating authentication and account management workflows in the TestYard web application.
 
-The project demonstrates practical knowledge of test analysis, test case design, manual test execution, defect investigation, and evidence-based reporting.
+This project demonstrates practical skills in requirements analysis, test case design, manual test execution, defect investigation, and evidence-based test reporting.
 
 ## Project Overview
 
-The objective of this project is to evaluate the behavior of web authentication workflows, identify potential issues, validate input handling, and document test results in a structured and traceable manner.
+The objective of this project is to assess the behavior of web authentication workflows, validate input handling, identify potential issues, and document test results in a structured and traceable manner.
 
-Testing is performed manually, with test cases and execution results maintained in Markdown format.
+Testing is performed manually. Test cases, execution results, requirements, and supporting evidence are maintained in this GitHub repository.
 
 ## Application Under Test
 
@@ -17,17 +16,17 @@ Testing is performed manually, with test cases and execution results maintained 
 - **Testing Type:** Manual Software Testing
 - **Test Environment:** Web Browser
 - **Test Documentation:** Markdown
-- **Test Management:** GitHub Repository
+- **Version Control:** GitHub
 
 ## Testing Scope
 
-The project currently covers five major modules:
+The project covers five major authentication and account management modules:
 
 | Module | Description |
 |---|---|
 | Login | Authentication, input validation, incorrect credentials, and account lockout |
 | Registration | Registration form validation, input boundaries, duplicate accounts, and password rules |
-| OTP Verification | OTP generation, verification, expiration notice, and request/verification limits |
+| OTP Verification | OTP generation, verification, expiration behavior, and request/verification limits |
 | Profile & Session Management | Profile access, profile updates, session behavior, and logout |
 | Forgot Password | Password reset requests, email validation, request rate limiting, and cooldown recovery |
 
@@ -58,13 +57,13 @@ The current execution reports contain the following results:
 | Forgot Password | 17 | 11 | 0 | 6 |
 | **Total** | **71** | **50** | **7** | **14** |
 
-**Note:** Test cases marked as `NOT EXECUTED` have not been verified. `OBSERVATION` is used when behavior was observed but its expected result cannot be conclusively determined from the available requirements.
+**Note:** `NOT EXECUTED` indicates test cases that have not yet been performed. `OBSERVATION` indicates that the application behavior was observed, but its conformity with the expected behavior could not be conclusively determined from the available requirements.
 
 ## Repository Structure
 
 | Directory | Description |
 |---|---|
-| `01-Requirements-Analysis/` | Requirements analysis and testing scope |
+| `01-Requirements-Analysis/` | Requirements analysis, requirements catalog, and traceability matrix |
 | `02-Test-Cases/` | Documented test scenarios for each module |
 | `03-Test-Execution/` | Actual test execution results |
 | `04-Bug-Reports/` | Defect investigation and bug reports |
@@ -75,6 +74,8 @@ The current execution reports contain the following results:
 Each module has dedicated test case and test execution documents.
 
 The documentation aims to maintain traceability between:
+
+- Identified requirements
 - Test scenarios
 - Execution results
 - Supporting evidence
@@ -94,29 +95,32 @@ Potential defects are investigated and documented using structured reports conta
 - Status
 - Supporting Evidence
 
-A suspected OTP request-limit issue was investigated and classified as a false positive after clarifying the distinction between OTP generation limits and incorrect verification attempts.
+A suspected OTP request-limit issue was investigated and classified as a false positive after distinguishing between OTP generation limits and incorrect verification attempts.
 
 ## Tools
 
-- GitHub – Version control and project documentation
-- Markdown – Test case and report documentation
-- Web Browser – Manual test execution
-- Click Counter with Time Display – Supplementary tracking of OTP verification attempts
+- **GitHub:** Version control and project documentation
+- **Markdown:** Test case and report documentation
+- **Web Browser:** Manual test execution
+- **Click Counter with Time Display:** Supplementary tracking of OTP verification attempts
 
 ## Project Status
 
 **Status: Ongoing**
 
-The five authentication modules have initial test case design, execution reports, and requirements traceability documentation.
+All five authentication modules have initial test case designs, execution reports, and requirements traceability documentation.
 
-Selected scenarios are supported by screenshots and supplementary test evidence.
+Selected test scenarios are supported by screenshots and supplementary evidence.
 
-Further work includes:
+Remaining activities include:
+
 - Reviewing unexecuted test scenarios.
-- Verifying the complete password reset workflow, including actual email delivery and token validation.
+- Verifying the complete password reset workflow, including actual email delivery and reset token validation.
+- Resolving outstanding requirements traceability gaps.
 - Expanding test evidence where necessary.
-- Improving requirements traceability.
-- Refining the final project documentation.
+- Refining project documentation.
+
+**Testing Limitation:** Some workflows depend on backend functionality that may not be fully available in the demonstration environment. Such scenarios are explicitly identified as unexecuted rather than reported as successful.
 
 ---
 
