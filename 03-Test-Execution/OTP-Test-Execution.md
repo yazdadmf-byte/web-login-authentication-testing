@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | TC-OTP-001 | Verify OTP using a valid code | The valid OTP was accepted and the user was redirected to the account. | PASS | - |
 | TC-OTP-002 | Verify OTP using an incorrect code | The application rejected the incorrect OTP. | PASS | - |
-| TC-OTP-003 | Verify OTP after expiration | The OTP expired after approximately 2 minutes and could no longer be used. | PASS | - |
+| TC-OTP-003 | Verify OTP after expiration | The application displayed a 2-minute expiration notice. However, actual OTP expiration was not independently confirmed under controlled conditions. | OBSERVATION | - |
 | TC-OTP-004 | Enter incorrect OTP repeatedly | After 3 consecutive incorrect verification attempts, further attempts were blocked. The 4th attempt was rejected. | PASS | OTP-EVIDENCE-004 to 007 |
 | TC-OTP-005 | Request a new OTP before the previous code expires | Not verified. | NOT EXECUTED | - |
 | TC-OTP-006 | Enter OTP using Persian digits | Not tested. | NOT EXECUTED | - |
@@ -43,8 +43,9 @@
 | Metric | Count |
 |---|---:|
 | Total Test Scenarios | 14 |
-| Passed | 6 |
+| Passed | 5 |
 | Failed | 0 |
+| Observation | 1 |
 | Not Executed | 8 |
 
 ## 5. Test Evidence Reference
