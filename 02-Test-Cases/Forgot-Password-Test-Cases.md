@@ -52,6 +52,7 @@ The test cases cover:
 - Security Testing
 - Rate Limiting Testing
 - Account Enumeration Prevention
+- Boundary Value Analysis (BVA)
 
 ## 5. Execution Reference
 
