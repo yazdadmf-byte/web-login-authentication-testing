@@ -27,6 +27,8 @@ They should not be interpreted as officially confirmed business or system requir
 | REQ-LOG-008 | Correct credentials remain blocked while the account is locked. | Observed |
 | REQ-LOG-009 | Login becomes possible again after the lockout period ends. | Observed |
 | REQ-LOG-010 | Password characters are masked during entry. | Observed |
+| REQ-LOG-OBS-001 | No Show/Hide password control was observed. | Observed Behavior |
+| REQ-LOG-OBS-002 | Lockout messages were displayed without showing the remaining lockout time. | Observed Behavior |
 
 ## 4. Registration Requirements
 
@@ -64,6 +66,7 @@ They should not be interpreted as officially confirmed business or system requir
 | REQ-OTP-008 | The 11th OTP generation request is blocked by a rate-limit mechanism. | Observed |
 
 **Note:** The actual OTP expiration behavior has not been independently confirmed. The 2-minute duration is currently documented as information displayed by the application.
+**Note:** The application displays a 2-minute OTP expiration period. However, the actual expiration behavior has not been independently confirmed during testing. Therefore, the displayed expiration message should not be considered proof of successful OTP expiration validation.
 
 ## 6. Profile and Session Management Requirements
 
@@ -87,6 +90,8 @@ They should not be interpreted as officially confirmed business or system requir
 | REQ-FP-004 | Repeated reset requests trigger a rate-limit mechanism. | Observed |
 | REQ-FP-005 | Further reset requests are blocked after the tested request limit is reached. | Observed |
 | REQ-FP-006 | The reset request restriction persists after page refresh. | Observed |
+| REQ-FP-OBS-001 | Email addresses with different letter casing were accepted. | Observed Behavior |
+| REQ-FP-OBS-002 | The reset request rate limit remained effective after changing the email address. | Observed Behavior |
 
 **Note:** Actual reset email delivery, reset-token validation, and successful password replacement have not yet been verified.
 
@@ -111,28 +116,29 @@ They are documented for transparency and further investigation, rather than bein
 
 ### 9.1 Login Observations
 
-| Test Case ID | Observed Behavior | Status |
-|---|---|---|
-| TC-LOGIN-008 | No Show/Hide password control was observed. | OBSERVATION |
-| TC-LOGIN-012 | Lockout messages were displayed without showing the remaining lockout time. | OBSERVATION |
+| Requirement ID | Test Case ID | Observed Behavior | Status |
+|---|---|---|---|
+| REQ-LOG-OBS-001 | TC-LOGIN-008 | No Show/Hide password control was observed. | OBSERVATION |
+| REQ-LOG-OBS-002 | TC-LOGIN-012 | Lockout messages were displayed without showing the remaining lockout time. | OBSERVATION |
 
 ### 9.2 Registration Observations
 
-| Test Case ID | Observed Behavior | Status |
-|---|---|---|
-| TC-REG-006 | Full Name accepted numbers and special characters. | OBSERVATION |
-| TC-REG-007 | Full Name accepted Persian characters. | PASS |
-| TC-REG-017 | Password fields accepted spaces. | OBSERVATION |
-| TC-REG-021 | Registration accepted an already-used Full Name. | OBSERVATION |
-| TC-REG-022 | No specific restriction or error was observed after repeated Create Account clicks. | OBSERVATION |
+| Requirement ID | Test Case ID | Observed Behavior | Status |
+|---|---|---|---|
+| REQ-REG-OBS-001 | TC-REG-006 | Full Name accepted numbers and special characters. | OBSERVATION |
+| REQ-REG-OBS-002 | TC-REG-007 | Full Name accepted Persian characters. | PASS |
+| REQ-REG-OBS-003 | TC-REG-009 | Email addresses with leading or trailing spaces were accepted. | OBSERVATION |
+| REQ-REG-OBS-004 | TC-REG-017 | Password fields accepted spaces. | OBSERVATION |
+| REQ-REG-OBS-005 | TC-REG-021 | Registration accepted an already-used Full Name. | OBSERVATION |
+| REQ-REG-OBS-006 | TC-REG-022 | No specific restriction or error was observed after repeated Create Account clicks. | OBSERVATION |
 
 ### 9.3 Forgot Password Observations
 
-| Test Case ID | Observed Behavior | Status |
-|---|---|---|
-| TC-FP-006 | Email addresses with different letter casing were accepted. | PASS |
-| TC-FP-010 | The reset request rate limit remained effective after changing the email address. | PASS |
-| TC-FP-011 | A new reset request was allowed after waiting for the two-minute cooldown period. | PASS |
+| Requirement ID | Test Case ID | Observed Behavior | Status |
+|---|---|---|---|
+| REQ-FP-OBS-001 | TC-FP-006 | Email addresses with different letter casing were accepted. | PASS |
+| REQ-FP-OBS-002 | TC-FP-010 | The reset request rate limit remained effective after changing the email address. | PASS |
+| REQ-FP-004 | TC-FP-011 | A new reset request was allowed after waiting for the two-minute cooldown period. | PASS |
 
 ## 10. Unverified and Exploratory Scenarios
 
