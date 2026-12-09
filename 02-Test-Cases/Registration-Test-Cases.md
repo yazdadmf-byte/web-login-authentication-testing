@@ -47,6 +47,7 @@ validation, and successful registration.
 ## 4. Testing Techniques
 
 - Functional Testing
+- Positive Testing
 - Negative Testing
 - Boundary Value Analysis
 - Equivalence Partitioning
